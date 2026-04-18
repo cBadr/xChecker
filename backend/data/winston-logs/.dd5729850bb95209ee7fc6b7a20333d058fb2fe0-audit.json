@@ -1,0 +1,20 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 7
+    },
+    "auditLog": "D:\\Clode\\01-Good\\backend\\data\\winston-logs\\.dd5729850bb95209ee7fc6b7a20333d058fb2fe0-audit.json",
+    "files": [
+        {
+            "date": 1776462971555,
+            "name": "D:\\Clode\\01-Good\\backend\\data\\winston-logs\\combined-2026-04-17.log",
+            "hash": "d349d35fc0356b64989aaf1b0b5c14e7d7491eb2af33826560316ba8b33763fd"
+        },
+        {
+            "date": 1776463200950,
+            "name": "D:\\Clode\\01-Good\\backend\\data\\winston-logs\\combined-2026-04-18.log",
+            "hash": "908f37ee47f76d046159e72bf4cdf779429100812f1c1c77338ef029c79d8481"
+        }
+    ],
+    "hashType": "sha256"
+}

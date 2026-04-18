@@ -1,0 +1,9 @@
+Hello,
+
+This is a test email sent by EmailVerifier Pro to verify your email address is active and receiving messages.
+
+If you received this email, your inbox is working correctly.
+
+---
+EmailVerifier Pro - Professional Email Verification
+⚠️ This is an automated verification email. Please do not reply.

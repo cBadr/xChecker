@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "D:\\Clode\\01\\backend\\data\\winston-logs\\.98667ac416a5c831cc0fe58e7e6c16e615f6a357-audit.json",
+    "files": [
+        {
+            "date": 1776420385601,
+            "name": "D:\\Clode\\01\\backend\\data\\winston-logs\\error-2026-04-17.log",
+            "hash": "fcd1995af6d67b83102094a6489464158c12e0831dfa85df29b50365c4025f30"
+        }
+    ],
+    "hashType": "sha256"
+}
